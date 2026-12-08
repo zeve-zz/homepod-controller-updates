@@ -3,6 +3,27 @@
     <channel>
         <title>HomePod Controller</title>
         <item>
+            <title>1.0.25</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — thanks for testing.
+</p>
+<h3>New</h3>
+<ul>
+<li><strong>Beta key.</strong> HomePod Controller now asks for your beta key the first time it opens. It's in your beta invite email. No key yet? Choose Join the Beta and we'll send you one.</li>
+<li><strong>Hold ⌘ to see your rooms.</strong> With HomePod Controller open, hold ⌘ for a moment to open the room list with each room's number, and let go to close it. ⌘1 to ⌘9 still switch rooms.</li>
+</ul>
+<h3>Changes</h3>
+<ul>
+<li><strong>Updates download when you choose Install Update,</strong> so you always get the newest version.</li>
+</ul>]]></description>
+            <pubDate>Tue, 08 Dec 2026 10:42:48 -0500</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.25/HomePod.Controller.1.0.25.zip" length="36274012" type="application/octet-stream" sparkle:edSignature="RDWwngoNLm/9nLkcloj6QZkJSeh8tc6WE335+f3tfacwfQwbOLHYUlTGmYOUbdgec5ERkTyk7eM1xlq9awshAg=="/>
+        </item>
+        <item>
             <title>1.0.24.1</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — thanks for testing.
@@ -49,22 +70,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.24/HomePod.Controller.1.0.24.zip" length="37081555" type="application/octet-stream" sparkle:edSignature="cznR0TLHW1JR5crSK+omYpnY8J7VHsyBBtM22YJ5XiixIGXWv3iHHBzEqycU2Buf3R0yppb5EFsS3Nr6g9e1Dw=="/>
-        </item>
-        <item>
-            <title>1.0.23.2</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — thanks for testing.
-</p>
-<h3>Fixes</h3>
-<ul>
-<li><strong>Speakers stay in the list.</strong> On some Wi-Fi networks a speaker could drop out of the list for a moment, or a stereo pair could briefly show as one of its halves. The app now asks speakers directly and remembers where they are, so every room shows up when the app opens and stays put.</li>
-</ul>]]></description>
-            <pubDate>Wed, 18 Nov 2026 10:09:28 -0500</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.0.23.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.23.2/HomePod.Controller.1.0.23.2.zip" length="36894586" type="application/octet-stream" sparkle:edSignature="dPMb94m1Rd/HopAPbIG+s4KhkWJeRmySs1bRfASniJlqY6WmDQS0RhBIVJHodANIkHV+A0YydWS8MlyiyCgADQ=="/>
         </item>
     </channel>
 </rss>
