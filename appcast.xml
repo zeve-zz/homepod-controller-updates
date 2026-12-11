@@ -3,6 +3,24 @@
     <channel>
         <title>Roomful</title>
         <item>
+            <title>1.0.28</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — thanks for testing.
+</p>
+<h3>Changes</h3>
+<ul>
+<li><strong>A nicer key window.</strong> Entering your key looks better, and you get a proper welcome once you're in.</li>
+<li><strong>The menu bar icon opens Roomful as you left it.</strong> With Apple Music beside the controls or without. The "Open Apple Music from the menu bar icon" setting is gone, since you no longer need it.</li>
+<li><strong>Clearer stereo pair setting.</strong> Settings › General › Ungroup stereo pairs now explains what it does, and has a Never option.</li>
+</ul>]]></description>
+            <pubDate>Fri, 11 Dec 2026 10:48:22 -0500</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.28/Roomful.1.0.28.zip" length="36260575" type="application/octet-stream" sparkle:edSignature="jAOdMAR2FVbbjBfTq+CGPzZwSKVaUQw/Vv/k80qBRBB4t2lHOc85xBoZ5z5C7l26+lEmIVl9Blp1Y+bhID2uCg=="/>
+        </item>
+        <item>
             <title>1.0.27</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — thanks for testing.
@@ -35,27 +53,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.26/HomePod.Controller.1.0.26.zip" length="36278213" type="application/octet-stream" sparkle:edSignature="7enHWG9jg/UVRhJ39Z6nA4vur7h5f4mOQQ6v3vcfuWs8v/Z4Udpk/ZADpLEoSDUeiGYjPU9FcQ/5ReBD2mpJDw=="/>
-        </item>
-        <item>
-            <title>1.0.25</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — thanks for testing.
-</p>
-<h3>New</h3>
-<ul>
-<li><strong>Beta key.</strong> HomePod Controller now asks for your beta key the first time it opens. It's in your beta invite email. No key yet? Choose Join the Beta and we'll send you one.</li>
-<li><strong>Hold ⌘ to see your rooms.</strong> With HomePod Controller open, hold ⌘ for a moment to open the room list with each room's number, and let go to close it. ⌘1 to ⌘9 still switch rooms.</li>
-</ul>
-<h3>Changes</h3>
-<ul>
-<li><strong>Updates download when you choose Install Update,</strong> so you always get the newest version.</li>
-</ul>]]></description>
-            <pubDate>Tue, 08 Dec 2026 10:42:48 -0500</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.25/HomePod.Controller.1.0.25.zip" length="36274012" type="application/octet-stream" sparkle:edSignature="RDWwngoNLm/9nLkcloj6QZkJSeh8tc6WE335+f3tfacwfQwbOLHYUlTGmYOUbdgec5ERkTyk7eM1xlq9awshAg=="/>
         </item>
     </channel>
 </rss>
