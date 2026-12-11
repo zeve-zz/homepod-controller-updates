@@ -16,7 +16,7 @@
             <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/Roomful.1.0.27.zip" length="36233054" type="application/octet-stream" sparkle:edSignature="7CXMXokele96dOQCVVsjaNQUgJCZxbKmRi5LbuA2Q35xIbj5/Omsn3zcTAxfJPEF/tSIk4TXzsXkDQLjrSgoAw=="/>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.27/Roomful.1.0.27.zip" length="36233054" type="application/octet-stream" sparkle:edSignature="7CXMXokele96dOQCVVsjaNQUgJCZxbKmRi5LbuA2Q35xIbj5/Omsn3zcTAxfJPEF/tSIk4TXzsXkDQLjrSgoAw=="/>
         </item>
         <item>
             <title>1.0.26</title>
