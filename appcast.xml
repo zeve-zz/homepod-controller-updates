@@ -1,7 +1,23 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>HomePod Controller</title>
+        <title>Roomful</title>
+        <item>
+            <title>1.0.27</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — thanks for testing.
+</p>
+<h3>New</h3>
+<ul>
+<li><strong>HomePod Controller is now Roomful.</strong> Same app, new name. Your settings, speakers and beta key carry over, and there's nothing you need to do.</li>
+</ul>]]></description>
+            <pubDate>Fri, 11 Dec 2026 09:33:42 -0500</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/Roomful.1.0.27.zip" length="36233054" type="application/octet-stream" sparkle:edSignature="7CXMXokele96dOQCVVsjaNQUgJCZxbKmRi5LbuA2Q35xIbj5/Omsn3zcTAxfJPEF/tSIk4TXzsXkDQLjrSgoAw=="/>
+        </item>
         <item>
             <title>1.0.26</title>
             <description><![CDATA[<p>
@@ -40,30 +56,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.25/HomePod.Controller.1.0.25.zip" length="36274012" type="application/octet-stream" sparkle:edSignature="RDWwngoNLm/9nLkcloj6QZkJSeh8tc6WE335+f3tfacwfQwbOLHYUlTGmYOUbdgec5ERkTyk7eM1xlq9awshAg=="/>
-        </item>
-        <item>
-            <title>1.0.24.1</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — thanks for testing.
-</p>
-<h3>New</h3>
-<ul>
-<li><strong>Add a room to music from an Apple TV, iPhone or Mac.</strong> When a room plays music sent from another device, ticking another room now brings it in: the new room picks up the same song at the same spot and the album continues, and the rooms already playing join it.</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-<li><strong>Volume works again on added rooms.</strong> Volume is back to how it worked in 1.0.23, and both halves of a stereo pair now change together.</li>
-<li><strong>Any room can leave a group,</strong> including the one the music started in. The other rooms keep playing.</li>
-<li><strong>HomePods paired with an Apple TV show their real volume</strong> instead of a faded placeholder, and every speaker remembers its last volume between launches.</li>
-<li><strong>A steadier speaker list.</strong> Each room is one line that keeps its height, every ticked room has its own volume bar, and a room's volume is off while it's joining or leaving.</li>
-<li><strong>Adding a room is more reliable</strong> and no longer reports a failure before it succeeds.</li>
-</ul>]]></description>
-            <pubDate>Tue, 24 Nov 2026 19:21:03 -0500</pubDate>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>1.0.24.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.24.1/HomePod.Controller.1.0.24.1.zip" length="37107902" type="application/octet-stream" sparkle:edSignature="PtuNIRu5jDZ6ywFUSR2utZ6YnZnvJutR7R5FVBgOVpkUBYTvQRO1TW0aSM8ofxHybiILH+7XO1/wu7fzPyOOCg=="/>
         </item>
     </channel>
 </rss>
