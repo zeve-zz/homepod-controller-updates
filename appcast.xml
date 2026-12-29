@@ -3,6 +3,37 @@
     <channel>
         <title>Roomful</title>
         <item>
+            <title>1.0.30</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — thanks for testing.
+</p>
+<h3>Changes</h3>
+<ul>
+<li><strong>Shuffle and repeat.</strong> New buttons on the player.</li>
+<li><strong>A new bottom row.</strong> Up Next, your speakers and Apple Music sit together under the player.</li>
+<li><strong>Your library in Apple Music.</strong> The title is now a menu: your playlists, albums, artists and songs, the charts, and Up Next.</li>
+<li><strong>Up Next shows a paused speaker's queue.</strong></li>
+<li><strong>Rooms added while paused show as waiting.</strong> They join when you press play.</li>
+<li><strong>TV sound shows a cover and the film's name.</strong></li>
+<li><strong>Finds HomePods faster on first launch.</strong> And says clearly when macOS is blocking Roomful on your network.</li>
+<li><strong>Says when Apple's privacy notice is hiding your playlists.</strong> With a button to open the Music app and accept it.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Compilation albums listed no songs.</li>
+<li>A false "Search didn't work" while typing.</li>
+<li>Covers shown for the wrong song.</li>
+<li>The window jumping in size.</li>
+<li>Tooltips popped up too quickly.</li>
+</ul>]]></description>
+            <pubDate>Tue, 29 Dec 2026 09:00:58 -0500</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.30/Roomful.1.0.30.zip" length="36476855" type="application/octet-stream" sparkle:edSignature="EKGgnUpcbfdCckcUQ7b3tEKkvLdAy6+dgfVAdukob/84cpJXbbwheXQx6H4OZxQVMfimVAiIXpCOyupH/sRrDw=="/>
+        </item>
+        <item>
             <title>1.0.29</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — thanks for testing.
@@ -36,22 +67,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.28/Roomful.1.0.28.zip" length="36260575" type="application/octet-stream" sparkle:edSignature="jAOdMAR2FVbbjBfTq+CGPzZwSKVaUQw/Vv/k80qBRBB4t2lHOc85xBoZ5z5C7l26+lEmIVl9Blp1Y+bhID2uCg=="/>
-        </item>
-        <item>
-            <title>1.0.27</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — thanks for testing.
-</p>
-<h3>New</h3>
-<ul>
-<li><strong>HomePod Controller is now Roomful.</strong> Same app, new name. Your settings, speakers and beta key carry over, and there's nothing you need to do.</li>
-</ul>]]></description>
-            <pubDate>Fri, 11 Dec 2026 09:33:42 -0500</pubDate>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.27/Roomful.1.0.27.zip" length="36233054" type="application/octet-stream" sparkle:edSignature="7CXMXokele96dOQCVVsjaNQUgJCZxbKmRi5LbuA2Q35xIbj5/Omsn3zcTAxfJPEF/tSIk4TXzsXkDQLjrSgoAw=="/>
         </item>
     </channel>
 </rss>
