@@ -3,6 +3,27 @@
     <channel>
         <title>Roomful</title>
         <item>
+            <title>1.0.31</title>
+            <description><![CDATA[<p>
+<strong>Beta release</strong> — thanks for testing.
+</p>
+<h3>Changes</h3>
+<ul>
+<li><strong>HomePod minis get their own icon.</strong> Minis and mini pairs now look like minis in the room list, the Speakers page and the room pills.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Swapping speakers quickly (ticking one room, then unticking the one that was playing) left the first room playing and could end in "couldn't add, try again".</li>
+<li>A false "didn't respond. Try again." about a minute after such a swap.</li>
+</ul>]]></description>
+            <pubDate>Wed, 30 Dec 2026 15:21:30 -0500</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.31/Roomful.1.0.31.zip" length="36485611" type="application/octet-stream" sparkle:edSignature="zfWZcCSKCjpzQSYZxBv5KNNkGpiwPtaZeJWwftgxxLMQahVBdM9YSXlcjvyf+l7g2ySRcCKIMs0GqbZ/QYCRDg=="/>
+        </item>
+        <item>
             <title>1.0.30</title>
             <description><![CDATA[<p>
 <strong>Beta release</strong> — thanks for testing.
@@ -49,24 +70,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.29/Roomful.1.0.29.zip" length="36296665" type="application/octet-stream" sparkle:edSignature="sFyb6LWrE5+xlgPkc7oucLZFIFHqBYma8K+MNdWShtIMrcdOXAIdAvuvfdEjL8AZdlYA1LaGfVC6Vptub8yPCQ=="/>
-        </item>
-        <item>
-            <title>1.0.28</title>
-            <description><![CDATA[<p>
-<strong>Beta release</strong> — thanks for testing.
-</p>
-<h3>Changes</h3>
-<ul>
-<li><strong>A nicer key window.</strong> Entering your key looks better, and you get a proper welcome once you're in.</li>
-<li><strong>The menu bar icon opens Roomful as you left it.</strong> With Apple Music beside the controls or without. The "Open Apple Music from the menu bar icon" setting is gone, since you no longer need it.</li>
-<li><strong>Clearer stereo pair setting.</strong> Settings › General › Ungroup stereo pairs now explains what it does, and has a Never option.</li>
-</ul>]]></description>
-            <pubDate>Fri, 11 Dec 2026 10:48:22 -0500</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zeve-zz/homepod-controller-updates/releases/download/v1.0.28/Roomful.1.0.28.zip" length="36260575" type="application/octet-stream" sparkle:edSignature="jAOdMAR2FVbbjBfTq+CGPzZwSKVaUQw/Vv/k80qBRBB4t2lHOc85xBoZ5z5C7l26+lEmIVl9Blp1Y+bhID2uCg=="/>
         </item>
     </channel>
 </rss>
